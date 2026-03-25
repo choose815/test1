@@ -1,0 +1,60 @@
+{
+  "pages": [
+  
+
+    "pages/logs/logs",
+    "pages/test1/test1",
+    "pages/test2/test2",
+    "pages/webview/webview",
+    "pages/test1/test1_1/test1_1",
+    "pages/test1/test1_2/test1_2",
+    "pages/test1/test1_3/test1_3",
+    "pages/fenlei/index",
+    "pages/cuyu/index",
+    "pages/huishou/huishou",
+    "pages/qita/qita",
+    "pages/youhai/youhai"
+    
+  ],
+  "usingComponents": {
+    "van-button": "@vant/weapp/button/index",
+    "van-dialog": "@vant/weapp/dialog/index",
+    "van-search": "@vant/weapp/search/index",
+    "van-toast": "@vant/weapp/toast/index",
+    "van-popup": "@vant/weapp/popup/index",
+    "van-tabs": "vant-weapp/tabs/index",
+    "van-tab": "vant-weapp/tab/index",
+    "van-field": "vant-weapp/field/index",
+    "van-card": "vant-weapp/card/index"
+  },
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "Weixin",
+    "navigationBarBackgroundColor": "#ffffff"
+  },
+  "tabBar": {
+    "list": [
+      {
+        "pagePath": "pages/test1/test1",
+        "text": " 首页",
+        "iconPath": "pages/images/首页.png",
+        "selectedIconPath": "pages/images/首页.png"
+      },
+      {
+        "pagePath": "pages/test2/test2",
+        "text": "智能识别",
+        "iconPath": "pages/images/智能识别.png",
+        "selectedIconPath": "pages/images/智能识别.png"
+      },
+      {
+        "pagePath": "pages/fenlei/index",
+        "text": "分类",
+        "iconPath": "pages/images/垃圾分类屋.png",
+        "selectedIconPath": "pages/images/垃圾分类屋.png"
+      }
+    ]
+  },
+  "componentFramework": "glass-easel",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

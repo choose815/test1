@@ -1,0 +1,21 @@
+<!-- pages/test1/test1_1/test1_1.wxml -->
+<view class="news-page">
+  <view class="title">最新新闻</view>
+
+  <!-- 新闻列表 -->
+  <view 
+    class="news-item" 
+    wx:for="{{newsList}}" 
+    wx:key="id"
+    bindtap="onNewsClick"
+    data-weburl="{{item.web_url}}"
+  >
+    <image class="cover-img" src="{{item.cover_img}}" mode="aspectFill"></image>
+    <view class="news-content">
+      <text class="news-title">{{item.title}}</text>
+    </view>
+  </view>
+
+  <view class="loading" wx:if="{{loading}}">加载中...</view>
+  <view class="no-news" wx:if="{{!loading && newsList.length === 0}}">暂无新闻</view>
+</view>

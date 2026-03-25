@@ -1,0 +1,18 @@
+.tu{
+    height: 1200rpx;
+    width: 760rpx;
+    left: 100rpx;
+
+}
+.stroke-shadow-text {
+    font-size: 80rpx;
+    font-weight: bold;
+    color: #45b1c7; /* 文字颜色 */
+    /* 文字描边 */
+    -webkit-text-stroke: 1rpx #333;
+    /* 多重阴影实现立体效果 */
+    text-shadow: 
+      2rpx 2rpx 0 #333,
+      4rpx 4rpx 0 #666,
+      6rpx 6rpx 0 #999;
+  }

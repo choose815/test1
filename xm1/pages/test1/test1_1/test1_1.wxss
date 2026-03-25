@@ -1,0 +1,62 @@
+/* pages/test1/test1_1/test1_1.wxss */
+.news-page {
+    padding: 20rpx;
+    background-color: #f9f9f9;
+    min-height: 100vh;
+  }
+  
+  .title {
+    font-size: 36rpx;
+    font-weight: bold;
+    color: #333;
+    padding: 20rpx 0;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 20rpx;
+  }
+  
+  /* 新闻列表样式 */
+  .news-list {
+    gap: 15rpx;
+  }
+  
+  .news-item {
+    background: white;
+    padding: 20rpx;
+    border-radius: 8rpx;
+    margin-bottom: 15rpx;
+    box-shadow: 0 1rpx 3rpx rgba(0,0,0,0.05);
+  }
+  
+  .news-title {
+    font-size: 32rpx;
+    color: #333;
+    margin-bottom: 10rpx;
+    display: block;
+  }
+  
+  .news-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 24rpx;
+    color: #666;
+  }
+  
+  .summary {
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  
+  .time {
+    color: #999;
+    margin-left: 10rpx;
+  }
+  
+  /* 加载提示 */
+  .loading, .no-news {
+    text-align: center;
+    padding: 50rpx 0;
+    color: #999;
+    font-size: 28rpx;
+  }

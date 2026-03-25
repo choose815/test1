@@ -1,0 +1,23 @@
+<view class="stroke-shadow-text">厨余垃圾</view>
+<view>指易腐烂的、含有机质的生活垃圾，包括家庭厨余垃圾、餐厨垃圾、其他厨余垃圾。</view>
+<text style="white-space: normal; word-break: break-all;color: black;font-size: 37rpx;font-weight: 700;">主要类别包括：食材废料、过期食物、饮食残渣、瓜果皮核、糖果糕点、食品调料、南北干货、废弃食用油脂等。</text>
+
+
+<image class="tu" src="https://ts1.tc.mm.bing.net/th/id/OIP-C.8qoa2_cAMs5-3W9X813BbwHaNK?rs=1&pid=ImgDetMain&o=7&rm=3" mode=""/>
+
+<view>
+<text style="color: #4E9658; font-size: 37rpx;white-space: normal; word-break:break-all; font-weight: 1000;">以下类别不归入厨余垃圾：</text></view>
+<text style="white-space: normal; word-break: break-all;color: black;font-size: 32rpx;font-weight: 700;">猪牛羊骨等大块骨头，生蚝壳、扇贝壳、螺蛳壳等贝壳，榴莲壳、椰子壳、坚果及坚果壳等，甘蔗皮、甘蔗渣、粽叶、玉米棒、玉米衣等难降解植物及清扫保洁垃圾，按其他垃圾投放。</text>
+<view>
+<text style="color: #4E9658; font-size: 37rpx;white-space: normal; word-break:break-all; font-weight: 1000; ">投放注意事项</text></view>
+<text style="white-space: normal; word-break: break-all;color: black;font-size: 32rpx;font-weight: 700;">1.家庭厨余垃圾投放要点：
+(1) 家庭厨余垃圾应在家沥干水、去除包装物后，存放于家中的厨余垃圾容器内。
+(2) 投放时应去除垃圾袋，投放至厨余垃圾收集容器内，垃圾袋投放至其他垃圾收集容器内。
+(3) 吃完快餐的剩菜剩饭应沥干汁水后投放至厨余垃圾收集容器内，餐盒或包装物应作为其他垃圾投放。鼓励居民将餐盒清洗干净后投放至可回收物收集容器内。
+2. 餐厨垃圾和废弃食用油脂（餐饮服务企业、食堂等产生的）应分别单独分类、单独收运，不应混入其他类别厨余垃圾。餐厨垃圾和废弃食用油脂应交由特许经营企业收运。
+3. 农贸（批发）市场应做好净菜上市，商户应将厨余垃圾与包装物分开投放。厨余垃圾交由城市管理部门或经许可的收运企业收运。
+4. 厨余垃圾实行就近就地自行处置的，按照相关规定执行。
+5. 纸巾、牙签等属于其他垃圾，应避免混到厨余垃圾中。
+6. 土培植物不归入厨余垃圾，土培植物应土、盆、植物分离，培养土可重复利用或用于小区绿化，植物作为其他垃圾投放，盆按材质类别投放。
+7. 动物尸骸及废弃肉制品（含宠物尸骸）的收集处理另有规定的，从其规定，不得混入生活垃圾。
+</text>

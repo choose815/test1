@@ -1,0 +1,64 @@
+<!-- pages/index/index.wxml -->
+<view class="container">
+  <!-- 主图标区域（点击打开popup） -->
+  <view class="icon-container" bindtap="showPopup">
+    <view class="detection-icon">
+      <text class="icon-emoji">📷</text>
+      <text class="icon-text">拍照识别</text>
+    </view>
+  </view>
+
+  <!-- 弹出层（默认隐藏，通过showPopup控制） -->
+  <view class="popup-mask" wx:if="{{showPopup}}" bindtap="hidePopup"></view>
+  <view class="popup" wx:if="{{showPopup}}">
+    <view class="popup-title">选择图片来源</view>
+    <view class="popup-options">
+      <view class="popup-option" bindtap="chooseFromAlbum">
+        <text class="option-icon">🖼️</text>
+        <text class="option-text">从相册选择</text>
+      </view>
+      <view class="popup-option" bindtap="takePhoto">
+        <text class="option-icon">📸</text>
+        <text class="option-text">拍摄照片</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 图片和分析结果展示区（选择图片后显示） -->
+  <view class="result-section" wx:if="{{imagePath}}">
+    <image 
+      src="{{imagePath}}" 
+      mode="widthFix" 
+      class="selected-image"
+      bindtap="previewImage"  
+    ></image>
+    
+    <!-- 隐藏的Canvas用于分析 -->
+    <canvas 
+      type="2d" 
+      id="analysisCanvas" 
+      style="width: {{canvasWidth}}px; height: {{canvasHeight}}px; display: none;"
+    ></canvas>
+    
+    <!-- 加载状态 -->
+    <view class="analysis-loading" wx:if="{{!analysisResult}}">
+      <text class="loading-text">正在分析图片...</text>
+      <view class="loading-spinner"></view>
+    </view>
+    
+    <!-- 分析结果 -->
+    <view class="analysis-result" wx:if="{{analysisResult}}">
+      <view class="result-item">
+        <text class="result-label">识别物品：</text>
+        <text class="result-value">{{analysisResult.item}}</text>
+      </view>
+      <view class="result-item">
+        <text class="result-label">垃圾类型：</text>
+        <text class="result-value {{analysisResult.typeClass}}">{{analysisResult.type}}</text>
+      </view>
+      <view class="result-desc">{{analysisResult.description}}</view>
+    </view>
+    
+    <button class="retry-btn" bindtap="resetAnalysis">重新识别</button>
+  </view>
+</view>

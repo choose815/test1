@@ -1,0 +1,77 @@
+/* pages/fenlei/index.wxss */.hui{
+    position: fixed;
+    width: 350rpx;
+    height: 350rpx;
+    position: relative;
+    left: 20rpx; /* 图片位置：左移 260rpx */
+    top: 40rpx;  /* 图片位置：上移 100rpx */
+    /* 阴影样式：直接绑定在图片上 */
+    box-shadow: 6rpx 6rpx 12rpx rgba(0, 0, 0, 0.1); /* 阴影随图片移动 */
+    border-radius: 14rpx;
+}
+.cu{
+    position: fixed;
+    width: 350rpx;
+    height: 350rpx;
+    position: relative;
+    left: 370rpx; /* 图片位置：左移 260rpx */
+    top: -320rpx;  /* 图片位置：上移 100rpx */
+    /* 阴影样式：直接绑定在图片上 */
+    box-shadow: 6rpx 6rpx 12rpx rgba(0, 0, 0, 0.1); /* 阴影随图片移动 */
+    border-radius: 14rpx;
+}
+.you{
+    position: fixed;
+    width: 350rpx;
+    height: 350rpx;
+    position: relative;
+    left: 20rpx; /* 图片位置：左移 260rpx */
+    top: -250rpx;  /* 图片位置：上移 100rpx */
+    /* 阴影样式：直接绑定在图片上 */
+    box-shadow: 6rpx 6rpx 12rpx rgba(0, 0, 0, 0.1); /* 阴影随图片移动 */
+    border-radius: 14rpx;
+}
+.qi{
+    position: fixed;
+    width: 350rpx;
+    height: 350rpx;
+    position: relative;
+    left: 370rpx; /* 图片位置：左移 260rpx */
+    top: -610rpx;  /* 图片位置：上移 100rpx */
+    /* 阴影样式：直接绑定在图片上 */
+    box-shadow: 6rpx 6rpx 12rpx rgba(0, 0, 0, 0.1); /* 阴影随图片移动 */
+    border-radius: 14rpx;
+}
+.laji{
+    position: fixed;
+    width: 750rpx;
+    height: 350rpx;
+    position: relative;
+    left: 0rpx; /* 图片位置：左移 260rpx */
+    top: -530rpx;  /* 图片位置：上移 100rpx */
+    /* 阴影样式：直接绑定在图片上 */
+    box-shadow: 6rpx 6rpx 12rpx rgba(0, 0, 0, 0.1); /* 阴影随图片移动 */
+    border-radius: 14rpx;
+}
+.aihu{
+    position: fixed;
+    width: 750rpx;
+    height: 350rpx;
+    position: relative;
+    left: 0rpx; /* 图片位置：左移 260rpx */
+    top: -500rpx;  /* 图片位置：上移 100rpx */
+    /* 阴影样式：直接绑定在图片上 */
+    box-shadow: 6rpx 6rpx 12rpx rgba(0, 0, 0, 0.1); /* 阴影随图片移动 */
+    border-radius: 14rpx;
+}
+.wen{
+    position: fixed;
+    width: 750rpx;
+    height: 350rpx;
+    position: relative;
+    left: 0rpx; /* 图片位置：左移 260rpx */
+    top: -500rpx;  /* 图片位置：上移 100rpx */
+    /* 阴影样式：直接绑定在图片上 */
+    box-shadow: 6rpx 6rpx 12rpx rgba(0, 0, 0, 0.1); /* 阴影随图片移动 */
+    border-radius: 14rpx;
+}

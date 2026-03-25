@@ -1,0 +1,188 @@
+<swiper 
+  indicator-dots="{{true}}" 
+  autoplay="{{true}}" 
+  interval="{{3000}}" 
+  duration="{{500}}" 
+  circular="{{true}}"
+  style="height: {{swiperHeight}}rpx;">
+  
+  <block wx:for="{{adsWitchText}}" wx:key="id">
+    <swiper-item>
+      <image 
+        src="{{item.imgUrl}}" 
+        mode="aspectFill" 
+        class="swiper-image"
+        bindtap="onBannerTap" 
+        data-url="{{item.linkUrl}}" 
+        data-index="{{index}}">
+      </image>
+      <view class="swiper-text">{{item.text}}</view>
+    </swiper-item>
+  </block>
+</swiper>
+
+<!-- 三个均匀分布的图标按钮容器 -->
+<view class="buttons-container">
+  <view 
+    class="tab-like-btn" 
+    wx:for="{{buttons}}" 
+    wx:key="index"
+    bindtap="onButtonTap"
+    data-index="{{index}}">
+    <image 
+      src="{{item.icon}}" 
+      mode="aspectFit" 
+      class="tab-icon">
+    </image>
+    <text class="tab-text">{{item.text}}</text>
+  </view>
+</view>
+
+<!-- 唯一的 van-tabs 组件（包含所有导航页） -->
+<van-tabs active="{{activeTab}}" bind:change="onTabChange" swipeable>
+  <!-- 第一个导航页：首页 -->
+  <van-tab title="新时尚" name="home">
+    <view class="tab-content">
+      <!-- 首页内容：3 个 van-card -->
+      <van-card
+        title="“市民课堂”推动垃圾分类成为低碳生活新时尚"
+        radius="12rpx"
+        desc="11月23日" 
+        border="{{true}}"
+      >
+      <view slot="thumb" bindtap="onNewsImageTap" data-url="https://www.msn.cn/zh-cn/news/other/%E5%B8%82%E6%B0%91%E8%AF%BE%E5%A0%82-%E6%8E%A8%E5%8A%A8%E5%9E%83%E5%9C%BE%E5%88%86%E7%B1%BB%E6%88%90%E4%B8%BA%E4%BD%8E%E7%A2%B3%E7%94%9F%E6%B4%BB%E6%96%B0%E6%97%B6%E5%B0%9A/ar-AA1QWDoQ?ocid=BingNewsLanding&cvid=361a141dbec54fb7f6fb3ff30297523e&ei=8">
+  <image src="https://img-s.msn.cn/tenant/amp/entityid/AA1QWRkB.img?w=534&h=363&m=6" class="custom-thumb"></image>
+</view>
+      </van-card>
+
+      <van-card
+        title="【一个中心三个支撑】西城街道西兴社区开展“有害垃圾收集日”主题宣传活动"
+        desc="11月19日" 
+        radius="12rpx"
+        border="{{true}}"
+      >
+      <view slot="thumb" bindtap="onNewsImageTap" data-url="https://www.msn.cn/zh-cn/news/other/%E4%B8%80%E4%B8%AA%E4%B8%AD%E5%BF%83%E4%B8%89%E4%B8%AA%E6%94%AF%E6%92%91-%E8%A5%BF%E5%9F%8E%E8%A1%97%E9%81%93%E8%A5%BF%E5%85%B4%E7%A4%BE%E5%8C%BA%E5%BC%80%E5%B1%95-%E6%9C%89%E5%AE%B3%E5%9E%83%E5%9C%BE%E6%94%B6%E9%9B%86%E6%97%A5-%E4%B8%BB%E9%A2%98%E5%AE%A3%E4%BC%A0%E6%B4%BB%E5%8A%A8/ar-AA1QDrXs?ocid=BingNewsLanding&cvid=361a141dbec54fb7f6fb3ff30297523e&ei=14">
+  <image src="https://img-s.msn.cn/tenant/amp/entityid/AA1QDfyR.img?w=534&h=410&m=6&x=371&y=233&s=399&d=146" class="custom-thumb"></image>
+</view>
+      </van-card>
+
+      <van-card
+        title="衡水市宝云公园垃圾分类主题区投入使用"
+        desc="11月24日" 
+        radius="12rpx"
+        border="{{true}}"
+      >
+      <view slot="thumb" bindtap="onNewsImageTap" data-url="https://www.msn.cn/zh-cn/news/other/%E8%A1%A1%E6%B0%B4%E5%B8%82%E5%AE%9D%E4%BA%91%E5%85%AC%E5%9B%AD%E5%9E%83%E5%9C%BE%E5%88%86%E7%B1%BB%E4%B8%BB%E9%A2%98%E5%8C%BA%E6%8A%95%E5%85%A5%E4%BD%BF%E7%94%A8/ar-AA1R0PSo?ocid=BingNewsLanding&cvid=da651047feee4c2ec9e17626858cf5b4&ei=10">
+  <image src="https://img-s.msn.cn/tenant/amp/entityid/AA1R16uu.img?w=534&h=401&m=6" class="custom-thumb"></image>
+</view>
+      </van-card>
+    </view>
+  </van-tab>
+
+
+
+  <!-- 第二个导航页：分类达人 -->
+  <van-tab title="分类达人" name="category">
+    <view class="tab-content">
+      <!-- 分类页内容：1 个 van-card -->
+      <van-card
+        title="为TA们点赞！我市9名“垃圾分类达人”受表彰"
+        desc="5月26日" 
+        radius="12rpx"
+        border="{{true}}"
+      >
+      <view slot="thumb" bindtap="onNewsImageTap" data-url="https://finance.sina.com.cn/jjxw/2025-05-23/doc-inexpeui1004271.shtml">
+  <image src="https://n.sinaimg.cn/spider20250523/214/w2048h1366/20250523/dd6e-4f42eed2c0cd6c367ebcb4f6054a3d11.jpg" class="custom-thumb"></image>
+</view>
+      </van-card>
+ <!-- 分类页内容：2个 van-card -->
+ <van-card
+        title="垃圾分类小达人 绿色环保伴成长"
+        desc="11月11日" 
+        radius="12rpx"
+        border="{{true}}"
+      >
+      <view slot="thumb" bindtap="onNewsImageTap" data-url="https://www.msn.cn/zh-cn/news/other/%E5%9E%83%E5%9C%BE%E5%88%86%E7%B1%BB%E5%B0%8F%E8%BE%BE%E4%BA%BA-%E7%BB%BF%E8%89%B2%E7%8E%AF%E4%BF%9D%E4%BC%B4%E6%88%90%E9%95%BF/ar-AA1Q2iL3?ocid=BingNewsLanding&cvid=2cbf18aa583a4b9dcd2d65274b0b5f46&ei=9">
+  <image src="https://img-s.msn.cn/tenant/amp/entityid/AA1Q22Gw.img?w=534&h=400&m=6" class="custom-thumb"></image>
+</view>
+      </van-card>
+
+
+      <van-card
+        title="重庆巴南：龙滨社区开展垃圾分类游园活动 百余人沉浸式学环保"
+        desc="10月14日" 
+        radius="12rpx"
+        border="{{true}}"
+      >
+      <view slot="thumb" bindtap="onNewsImageTap" data-url="https://www.msn.cn/zh-cn/news/other/%E9%87%8D%E5%BA%86%E5%B7%B4%E5%8D%97-%E9%BE%99%E6%BB%A8%E7%A4%BE%E5%8C%BA%E5%BC%80%E5%B1%95%E5%9E%83%E5%9C%BE%E5%88%86%E7%B1%BB%E6%B8%B8%E5%9B%AD%E6%B4%BB%E5%8A%A8-%E7%99%BE%E4%BD%99%E4%BA%BA%E6%B2%89%E6%B5%B8%E5%BC%8F%E5%AD%A6%E7%8E%AF%E4%BF%9D/ar-AA1NzhcD?ocid=BingNewsLanding&cvid=2cbf18aa583a4b9dcd2d65274b0b5f46&ei=14">
+  <image src="https://img-s.msn.cn/tenant/amp/entityid/AA1Nz0OS.img?w=534&h=401&m=6&x=59&y=130&s=612&d=79" class="custom-thumb"></image>
+</view>
+      </van-card>
+
+
+
+
+
+
+
+
+    </view>
+  </van-tab>
+
+
+
+
+
+
+
+
+
+
+  <!-- 第三个导航页：我的 -->
+  <van-tab title="社区动态 " name="mine">
+    <van-card
+        title="重庆两江新区大竹林街道：垃圾分类进社区 环保理念润童心"
+        desc="10月03日" 
+        radius="12rpx"
+        border="{{true}}"
+      >
+      <view slot="thumb" bindtap="onNewsImageTap" data-url="https://www.msn.cn/zh-cn/news/other/%E9%87%8D%E5%BA%86%E4%B8%A4%E6%B1%9F%E6%96%B0%E5%8C%BA%E5%A4%A7%E7%AB%B9%E6%9E%97%E8%A1%97%E9%81%93-%E5%9E%83%E5%9C%BE%E5%88%86%E7%B1%BB%E8%BF%9B%E7%A4%BE%E5%8C%BA-%E7%8E%AF%E4%BF%9D%E7%90%86%E5%BF%B5%E6%B6%A6%E7%AB%A5%E5%BF%83/ar-AA1P6rov?ocid=BingNewsLanding&cvid=10f38ca3a338402cecf045609087b772&ei=9">
+  <image src="https://img-s.msn.cn/tenant/amp/entityid/AA1P6p6Z.img?w=534&h=400&m=6" class="custom-thumb"></image>
+</view>
+      </van-card>
+
+
+
+      <van-card
+        title="垃圾分类宣传进商铺"
+        desc="10月31日" 
+        radius="12rpx"
+        border="{{true}}"
+      >
+      <view slot="thumb" bindtap="onNewsImageTap" data-url="https://www.msn.cn/zh-cn/news/other/%E5%9E%83%E5%9C%BE%E5%88%86%E7%B1%BB%E5%AE%A3%E4%BC%A0%E8%BF%9B%E5%95%86%E9%93%BA/ar-AA1Pjpwj?ocid=BingNewsLanding&cvid=10f38ca3a338402cecf045609087b772&ei=13">
+  <image src="https://ts1.tc.mm.bing.net/th/id/OIP-C.cx_zNxPCTmZoUxh5n0_f6wHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" class="custom-thumb"></image>
+</view>
+      </van-card>
+
+
+
+      <van-card
+        title="旧物换新颜、环保暖人心，沸城社区垃圾分类旧物置换活动"
+        desc="10月27日" 
+        radius="12rpx"
+        border="{{true}}"
+      >
+      <view slot="thumb" bindtap="onNewsImageTap" data-url="https://www.msn.cn/zh-cn/news/other/%E6%97%A7%E7%89%A9%E6%8D%A2%E6%96%B0%E9%A2%9C-%E7%8E%AF%E4%BF%9D%E6%9A%96%E4%BA%BA%E5%BF%83-%E6%B2%B8%E5%9F%8E%E7%A4%BE%E5%8C%BA%E5%9E%83%E5%9C%BE%E5%88%86%E7%B1%BB%E6%97%A7%E7%89%A9%E7%BD%AE%E6%8D%A2%E6%B4%BB%E5%8A%A8/ar-AA1Pk5qq?ocid=BingNewsLanding&cvid=10f38ca3a338402cecf045609087b772&ei=16">
+  <image src="https://ts1.tc.mm.bing.net/th/id/OIP-C.Fi2LK6WN0SGnmlRsTlGnXQHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" class="custom-thumb"></image>
+</view>
+      </van-card>
+
+
+
+
+
+
+  </van-tab>
+
+
+</van-tabs> <!-- 唯一的 van-tabs 闭合标签 -->

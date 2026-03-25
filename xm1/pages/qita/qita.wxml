@@ -1,0 +1,11 @@
+<view class="stroke-shadow-text">其他垃圾</view>
+<view>指除可回收物、有害垃圾、厨余垃圾以外的生活垃圾。</view>
+<text style="white-space: normal; word-break: break-all;color: black;font-size: 37rpx;font-weight: 700;">主要包括混杂、污损、易混淆且难以回收利用、无回收价值的废纸类、废塑料、废玻璃、废织物、废木材、废药品、废保健食品、废电池、废灯管、骨头贝壳、难降解植物、砖瓦陶瓷等生活垃圾。</text>
+
+<image class="tu" src="https://img.redocn.com/sheji/20200810/yuanchuangshouhuilajifenleiqitalajitubiaotiezhihaibao_11106007.jpg" mode=""/>
+
+<view>
+<text style="color: #7B7A7C; font-size: 37rpx;white-space: normal; word-break:break-all; font-weight: 1000; ">投放注意事项</text></view>
+<text style="white-space: normal; word-break: break-all;color: black;font-size: 32rpx;font-weight: 700;">1.对于成分复杂的制品或不能判断类别的生活垃圾，可将其视为其他垃圾，投放至其他垃圾收集容器内。
+2.园林绿化垃圾应按照有关规定进行收集处理，不得混入生活垃圾。。
+</text>

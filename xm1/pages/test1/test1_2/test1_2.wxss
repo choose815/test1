@@ -1,0 +1,55 @@
+/* pages/test1/test1_2/test1_2.wxss */
+.stroke-shadow-text1 {
+    font-size: 80rpx;
+    font-weight: bold;
+    color: RGB(123, 35, 79); /* 文字颜色 */
+    /* 文字描边 */
+    -webkit-text-stroke: 1rpx #333;
+    /* 多重阴影实现立体效果 */
+    text-shadow: 
+      2rpx 2rpx 0 #333,
+      4rpx 4rpx 0 #666,
+      6rpx 6rpx 0 #999;
+  }
+  .stroke-shadow-text2 {
+    font-size: 80rpx;
+    font-weight: bold;
+    color: RGB(139, 69, 19); /* 文字颜色 */
+    /* 文字描边 */
+    -webkit-text-stroke: 1rpx #333;
+    /* 多重阴影实现立体效果 */
+    text-shadow: 
+      2rpx 2rpx 0 #333,
+      4rpx 4rpx 0 #666,
+      6rpx 6rpx 0 #999;
+  }
+  .stroke-shadow-text3 {
+    font-size: 80rpx;
+    font-weight: bold;
+    color: RGB(22, 160, 133); /* 文字颜色 */
+    /* 文字描边 */
+    -webkit-text-stroke: 1rpx #333;
+    /* 多重阴影实现立体效果 */
+    text-shadow: 
+      2rpx 2rpx 0 #333,
+      4rpx 4rpx 0 #666,
+      6rpx 6rpx 0 #999;
+  }
+  .stroke-shadow-text4 {
+    font-size: 80rpx;
+    font-weight: bold;
+    color: RGB(51, 51, 51); /* 文字颜色 */
+    /* 文字描边 */
+    -webkit-text-stroke: 1rpx #333;
+    /* 多重阴影实现立体效果 */
+    text-shadow: 
+      2rpx 2rpx 0 #333,
+      4rpx 4rpx 0 #666,
+      6rpx 6rpx 0 #999;
+  }
+  .suoyou{
+      width:700rpx ;
+      height:550rpx ;
+
+    }
+   

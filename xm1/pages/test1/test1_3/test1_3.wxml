@@ -1,0 +1,106 @@
+<view class="test-container">
+  <view class="test-header">垃圾分类测试</view>
+
+  <!-- 1. 测试未开始状态 -->
+  <view wx:if="{{testStatus === 'init'}}" class="init-state">
+    <view class="init-desc">通过测试巩固垃圾分类知识</view>
+    <button 
+      type="primary" 
+      bindtap="startTest"
+      class="start-btn"
+    >
+      开始测试
+    </button>
+  </view>
+
+  <!-- 2. 答题中状态 -->
+  <view wx:if="{{testStatus === 'doing'}}" class="doing-state">
+    <view class="question-count">第 {{currentIndex + 1}}/{{totalCount}} 题</view>
+    
+    <view class="question-content">
+      {{currentQuestion.title}}
+    </view>
+
+    <view class="options-list">
+      <label 
+        wx:for="{{currentQuestion.options}}" 
+        wx:key="index" 
+        class="option-item"
+        data-index="{{index}}"
+        bindtap="selectOption"
+      >
+        <view class="option-marker {{selectedIndex === index ? 'selected' : ''}}">
+          {{String.fromCharCode(65 + index)}}
+        </view>
+        <view class="option-text">{{item}}</view>
+      </label>
+    </view>
+
+    <button 
+      type="primary" 
+      bindtap="submitAnswer"
+      disabled="{{selectedIndex === -1}}"
+      class="submit-btn"
+    >
+      提交答案
+    </button>
+  </view>
+
+  <!-- 3. 答案反馈状态 -->
+  <view wx:if="{{testStatus === 'feedback'}}" class="feedback-state">
+    <view class="feedback-result" style="background: {{isCorrect ? '#e8f5e9' : '#ffebee'}}; color: {{isCorrect ? '#2e7d32' : '#c62828'}}">
+      {{isCorrect ? '回答正确！' : '回答错误'}}
+    </view>
+
+    <view class="feedback-detail">
+      <view class="detail-item">
+        <view class="detail-label">你的答案：</view>
+        <view class="detail-value">{{currentQuestion.options[selectedIndex]}}</view>
+      </view>
+      <view class="detail-item">
+        <view class="detail-label">正确答案：</view>
+        <view class="detail-value">{{currentQuestion.options[currentQuestion.correct_index]}}</view>
+      </view>
+      <view class="detail-item">
+        <view class="detail-label">答案说明：</view>
+        <view class="detail-value">{{currentQuestion.explanation || '暂无说明'}}</view>
+      </view>
+    </view>
+
+    <button 
+      type="primary" 
+      bindtap="nextStep"
+      class="next-btn"
+    >
+      {{currentIndex + 1 === totalCount ? '查看结果' : '下一题'}}
+    </button>
+  </view>
+
+  <!-- 4. 测试结果状态 -->
+  <view wx:if="{{testStatus === 'result'}}" class="result-state">
+    <view class="result-score">
+      你的得分：{{score}} 分
+    </view>
+    <view class="result-stats">
+      <view class="stat-item">总题数：{{totalCount}} 题</view>
+      <view class="stat-item">答对：{{correctCount}} 题</view>
+      <view class="stat-item">答错：{{totalCount - correctCount}} 题</view>
+    </view>
+    <view class="result-tips" style="background: {{tipsBgColor}}; color: {{tipsColor}}">
+      {{tipsText}}
+    </view>
+    <button 
+      type="primary" 
+      bindtap="restartTest"
+      class="restart-btn"
+    >
+      重新测试
+    </button>
+  </view>
+
+  <!-- 加载提示 -->
+  <view wx:if="{{loading}}" class="loading">
+    <view class="loading-spinner"></view>
+    <view class="loading-text">加载中...</view>
+  </view>
+</view>

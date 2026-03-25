@@ -1,0 +1,27 @@
+<view class="stroke-shadow-text1">大件垃圾</view>
+<view style="color: RGB(123, 35, 79);font-size: 32rpx;font-weight: 700;">指重量超过 5 千克或体积超过 0.2 立方米或长度超过 1 米，且整体性强而需要拆解后再利用或处理的废弃物。主要类别包括家具和其他大件垃圾。</view>
+<image class="suoyou" src="https://ts2.tc.mm.bing.net/th/id/OIP-C.i07wmA7PmcP5hmh_FVqDIAHaFh?w=600&h=448&rs=1&pid=ImgDetMain&o=7&rm=3" mode=""/>
+<view style="white-space: normal; word-break: break-all;color: black;font-size: 32rpx;font-weight: 700;">常见的大件垃圾：
+沙发、床、床垫、桌凳、椅子、茶几、婴儿床、衣柜、书柜、鞋柜、自行车、轮椅、健身器材、金鱼缸、吊灯</view>
+<view style="font-size: 30rpx;font-weight: 600;"> 处理方式：应预约再生资源回收站（点）、物业服务公司或生活垃圾分类收集单位回收，或投放至大件垃圾收集点。大件垃圾专项收集、运输至大件垃圾拆解中心进行拆解。</view>
+<view style="height: 50rpx;"></view>
+
+<view class="stroke-shadow-text2">废弃年花年桔</view>
+<view style="color:RGB(139, 69, 19) ;font-size: 32rpx;font-weight: 700;" > 指春节用的花卉、桔子树等盆栽</view>
+<image  class="suoyou" src="https://huacheng.gz-cmc.com/upload/news/image/2024/02/27/3cc89069e88f4051ba882ea4d2da9bb1.jpeg" mode=""/>
+<view style="white-space: normal; word-break: break-all;color: black;font-size: 32rpx;font-weight: 700;"> 1. 废弃年花年桔 → 2. 搬运至指定收集点 / 预约上门回收 → 3. 花、泥、盆三分离 → 4. 资源化利用</view>
+<view style="font-size: 30rpx;font-weight: 600;"> 处理方式：投放至临时收集点，或预约有偿上门回收；花 / 泥 / 盆分离后，花盆回用 / 分类回收、花泥重复利用 / 小区绿化、花木复种 / 堆肥资源化</view>
+
+<view style="height: 50rpx;"></view>
+<view  class="stroke-shadow-text3">废弃电器电子产品</view>
+<view style="color: RGB(22, 160, 133);font-size: 32rpx;font-weight: 700;"> 不再具有原始使用价值且不能继续使用的电器电子产品及零（部）件、元（器）件、维修配件；主要包括办公设备、通讯设备、视听及广播电视设备、家用及类似用途电器、电动工具、电线电缆</view>
+<image class="suoyou"     src="https://img95.699pic.com/photo/60077/6915.jpg_wh860.jpg" mode=""/>
+<view style="white-space: normal; word-break: break-all;color: black;font-size: 32rpx;font-weight: 700;"> 常见品类:办公设备、通讯设备、收音机、电视机、音箱、空调、冰箱、洗衣机、电风扇、微波炉、热水器、消毒柜、抽油烟机、电动工具、电线电缆</view>
+<view style="font-size: 30rpx;font-weight: 600;"> 处理方式：按产品说明 / 售后标注回收，或交再生资源回收站；由具备资质的企业集中拆解</view>
+
+<view style="height: 50rpx;"></view>
+<view  class="stroke-shadow-text4">装饰装修废弃物</view>
+<view style="color: RGB(51, 51, 51);font-size: 32rpx;font-weight: 700;">指住宅、门店、办公、厂房、公共建筑等场所内部装饰装修、修缮维护等工程产生的废弃物</view>
+<image class="suoyou" src="https://ts1.tc.mm.bing.net/th/id/R-C.f0d6493e149ddfad435ae33ec6a80605?rik=thlyHEdKSucbDQ&riu=http%3a%2f%2fn.sinaimg.cn%2fsinakd20201202ac%2f598%2fw799h599%2f20201202%2f946f-ketnnaq2136558.jpg&ehk=HP3mxs5DkcXGc3OwEsql%2bJQmGQ1aVJdReNPoFxGoXo0%3d&risl=&pid=ImgRaw&r=0" mode=""/>
+<view style="white-space: normal; word-break: break-all;color: black;font-size: 32rpx;font-weight: 700;"> 常见品类:门窗、马桶、浴缸、洗手盆、瓷砖、石块 / 砖块、水泥 / 砂浆、木板</view>
+<view style="font-size: 30rpx;font-weight: 600;"> 处理方式：单独分类投放至指定临时堆放点，委托具备资质的运输单位运输</view>
